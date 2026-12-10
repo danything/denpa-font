@@ -8,11 +8,11 @@ mkdir -p "$S/denpa"
 
 # 字の一覧を作る denpa の表の版 (Renovate が追う)
 # renovate: datasource=git-refs depName=https://github.com/danything/denpa branch=main
-DENPA_COMMIT=5751147e2525fda9d1353c89e97f838ea1b511a6
+DENPA_COMMIT=374447a83d9ec85baa4ea650f1e07aa729e00fa8
 # EUC-JP の表 (WHATWG Encoding Standard の index-jis0208。ブラウザの TextDecoder と同じ字。
 # 字幕の漢字 (EUC-JP との差分) と、denpa のデータ放送のエンジン (TextDecoder('euc-jp') で読む) の 1〜84 区)
 # renovate: datasource=git-refs depName=https://github.com/whatwg/encoding branch=main
-WHATWG_ENCODING_COMMIT=7d2e3e08e11f57ba1b080390b490d53648c6f69c
+WHATWG_ENCODING_COMMIT=45c90d7e46727d282aaf7794fbae60973831749b
 # BIZ UDゴシック Regular (googlefonts/morisawa-biz-ud-gothic の GitHub リリース。OFL 1.1)。
 # 配布元のリリースの BIZ_UPSTREAM (sha256 は BIZ_UPSTREAM_SHA256) から出した ttf と許諾文を、このリポジトリのリリース
 # source-bizudgothic-<版> に置いてある。
