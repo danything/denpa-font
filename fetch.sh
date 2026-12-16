@@ -12,7 +12,7 @@ DENPA_COMMIT=e33f5ed7a3f8682e6743b5bd535278698dc5f1a7
 # EUC-JP の表 (WHATWG Encoding Standard の index-jis0208。ブラウザの TextDecoder と同じ字。
 # 字幕の漢字 (EUC-JP との差分) と、denpa のデータ放送のエンジン (TextDecoder('euc-jp') で読む) の 1〜84 区)
 # renovate: datasource=git-refs depName=https://github.com/whatwg/encoding branch=main
-WHATWG_ENCODING_COMMIT=45c90d7e46727d282aaf7794fbae60973831749b
+WHATWG_ENCODING_COMMIT=2e7ee1f8bbbb92f5d35a932e72fb01f8e1bc84ca
 # BIZ UDゴシック Regular (googlefonts/morisawa-biz-ud-gothic の GitHub リリース。OFL 1.1)。
 # 配布元のリリースの BIZ_UPSTREAM (sha256 は BIZ_UPSTREAM_SHA256) から出した ttf と許諾文を、このリポジトリのリリース
 # source-bizudgothic-<版> に置いてある。
